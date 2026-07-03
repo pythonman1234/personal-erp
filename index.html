@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Ledger — Personal ERP</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app">
+
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-head">
+      <div class="brand">
+        <div class="brand-mark">L</div>
+        <div>
+          <div class="brand-name">The Ledger</div>
+          <div class="brand-sub">Personal ERP · v0.1</div>
+        </div>
+      </div>
+    </div>
+    <nav class="sidebar-scroll" id="sidebar-nav"></nav>
+    <div class="sidebar-foot">
+      <div class="user-chip">
+        <div class="avatar">N</div>
+        <div>
+          <div class="who">Neha</div>
+          <div class="role">Owner · full access</div>
+        </div>
+      </div>
+    </div>
+  </aside>
+
+  <div>
+    <header class="topbar">
+      <button class="menu-btn" id="menu-btn">☰</button>
+      <div>
+        <div class="topbar-title" id="topbar-title">Overview</div>
+        <div class="topbar-crumb" id="topbar-crumb">The Ledger / Dashboard</div>
+      </div>
+      <div class="topbar-right">
+        <div class="search-box">
+          <span>⌕</span>
+          <input id="search-input" type="text" placeholder="Search modules…">
+        </div>
+        <button class="icon-btn" title="Notifications">🔔</button>
+        <button class="icon-btn" title="Settings">⚙</button>
+      </div>
+    </header>
+
+    <main>
+      <div id="view-root"></div>
+    </main>
+  </div>
+
+</div>
+
+<div class="overlay" id="overlay">
+  <div class="modal">
+    <div class="modal-head">
+      <h3 id="modal-title">New Entry</h3>
+      <button class="icon-btn" id="modal-cancel">✕</button>
+    </div>
+    <form id="modal-form">
+      <div class="modal-body" id="modal-body"></div>
+      <div class="modal-foot">
+        <button type="button" class="btn" id="modal-cancel-2" onclick="document.getElementById('modal-cancel').click()">Cancel</button>
+        <button type="submit" class="btn btn-primary">Save Entry</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
